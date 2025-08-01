@@ -1,0 +1,1 @@
+This is a placeholder for the glasses-frame-app. The full app includes React + Tailwind camera code.
